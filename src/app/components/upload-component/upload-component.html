@@ -1,0 +1,31 @@
+<div class="card flex flex-wrap gap-6 items-center justify-between">
+    <p-toast></p-toast>
+    <p-fileupload mode="basic" 
+        name="file"
+        chooseicon="pi pi-upload" 
+        chooseLabel="Seleccionar archivo"
+        accept="text/*" 
+        maxfilesize="1000000" 
+        (onSelect)="uploadFile($event)" 
+        [auto]="true" 
+        chooselabel="Browse" ></p-fileupload>
+    <h2>Subir archivo</h2>
+
+    <!--<p-fileUpload
+        name="file"
+        mode="basic"
+        chooseLabel="Seleccionar archivo"
+        [auto]="false"
+        [customUpload]="true"
+        (onSelect)="uploadFile($event)"
+        [maxFileSize]="10485760">
+    </p-fileUpload>-->
+
+    <p-progressSpinner
+    *ngIf="loading"
+    styleClass="mt-3"
+    strokeWidth="4">
+  </p-progressSpinner>
+
+    
+</div>
